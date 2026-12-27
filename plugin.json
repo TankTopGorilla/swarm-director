@@ -2,8 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "swarm-director",
   "displayName": "Swarm Director",
-  "version": "1.0.0",
-  "description": "Two-tier coordinator workflow: an Executive Coordinator delegates projects to a Builder Lead running parallel swarm workers, with automatic Boost QA.",
+  "version": "1.1.0",
+  "description": "Two-tier parallel-everything orchestrator: Executive Coordinator -> Builder Lead -> parallel build, sharded test, red-team breaker, and fix swarms with Swarm-Powered SVL.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "Build a modular 2D roguelike game with procedural levels, combat, inventory, and HUD",
@@ -24,6 +24,9 @@
     "orchestration",
     "boost",
     "parallel",
+    "parallel-testing",
+    "fix-swarm",
+    "adversarial-qa",
     "workflow",
     "game-dev",
     "architecture"
