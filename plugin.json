@@ -1,0 +1,31 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "swarm-director",
+  "displayName": "Swarm Director",
+  "version": "1.0.0",
+  "description": "Two-tier coordinator workflow: an Executive Coordinator delegates projects to a Builder Lead running parallel swarm workers, with automatic Boost QA.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Build a modular 2D roguelike game with procedural levels, combat, inventory, and HUD",
+    "Architect and build a full-stack task manager with auth, real-time sync, API, and tests",
+    "Implement a concurrent order matching engine with strict latency and invariant verification"
+  ],
+  "author": {
+    "name": "TankTopGorilla",
+    "url": "https://github.com/TankTopGorilla"
+  },
+  "homepage": "https://github.com/TankTopGorilla/swarm-director#readme",
+  "repository": "https://github.com/TankTopGorilla/swarm-director",
+  "license": "Apache-2.0",
+  "keywords": [
+    "swarm",
+    "coordinator",
+    "multi-agent",
+    "orchestration",
+    "boost",
+    "parallel",
+    "workflow",
+    "game-dev",
+    "architecture"
+  ]
+}
